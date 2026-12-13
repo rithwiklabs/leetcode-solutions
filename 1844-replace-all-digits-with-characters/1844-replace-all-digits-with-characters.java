@@ -1,10 +1,17 @@
 class Solution {
+    static char shift(char ch , int idx)
+    {
+        return (char)('a'+(ch-'a'+idx)%26);
+    }
     public String replaceDigits(String s) {
-        char[] arr=s.toCharArray();
-        for(int i=1;i<arr.length;i+=2)
+        StringBuilder str = new StringBuilder();
+        char[] c = s.toCharArray();
+        for(int i=0;i<s.length();i+=2)
         {
-            arr[i]=(char) (arr[i-1]+(arr[i]-'0'));
+            str.append(c[i]);
+            if(i+1<s.length())
+                str.append(shift(c[i],c[i+1]-'0'));
         }
-        return new String(arr);
+        return str.toString();
     }
 }
