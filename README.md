@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0137-single-number-ii) |
 | [0162-find-peak-element](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0164-maximum-gap](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0189-rotate-array) |
@@ -468,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0164-maximum-gap](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -801,4 +803,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0278-first-bad-version](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/rithwiklabs/leetcode-solutions/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
